@@ -28,7 +28,7 @@ The procedure to compile is close to the usual 'configure' 'make' 'make install'
     > sudo make install
 
 ##### Note for Windows platforms:
-The CMake project description is "Visual Studio" oriented. Using MingW may require some adaptation of the CMakeLists.txt file.
+The CMake project description is "Visual Studio" oriented. Using MingW may require some adaptation of the CMakeLists.txt file. You can benefit of the standard command line tools (make) by installing [MSYS](http://www.mingw.org/wiki/MSYS) of [MSYS2](http://www.msys2.org/).
 
 ----------------------------
 In case of trouble, contact me: <fober@grame.fr>
